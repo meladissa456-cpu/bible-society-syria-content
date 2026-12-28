@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لوحة تحكم التطبيق</title>
+<meta name="claude:search" content="Arabic right-to-left admin panel for a Bible Society mobile app. The person adds, edits, reorders and deletes products and news, with photos, prices and categories, then publishes the changes to the app. Blue and orange brand look, simple lists and forms.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="band">
+  <img src="img/brand-white.png" alt="دار الكتاب المقدس - سورية">
+  <h1>لوحة تحكم التطبيق</h1>
+  <button id="link-btn" class="line"></button>
+</header>
+<div class="strip" aria-hidden="true"></div>
+<p id="note" class="band" hidden></p>
+<main class="band">
+  <div class="bar">
+    <div class="seg" role="group" aria-label="القسم">
+      <button id="tab-products" data-tab="products">المنتجات</button>
+      <button id="tab-news" data-tab="news">الأخبار</button>
+    </div>
+    <button id="add" class="main"></button>
+  </div>
+  <div id="cats" class="chips"></div>
+  <ul id="list"></ul>
+</main>
+<footer id="save" class="band" hidden>
+  <b id="count"></b>
+  <button id="revert" class="line">إلغاء التعديلات</button>
+  <button id="publish" class="main">نشر على التطبيق</button>
+</footer>
+<div id="toast" role="status"></div>
+<dialog id="edit" aria-labelledby="edit-title"><form id="form" method="dialog" novalidate></form></dialog>
+<dialog id="link" aria-labelledby="link-title"><form id="link-form" method="dialog" novalidate></form></dialog>
+<script src="admin.js"></script>
+</body>
+</html>
