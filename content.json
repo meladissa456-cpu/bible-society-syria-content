@@ -114,6 +114,21 @@
  ],
  "products": [
   {
+   "id": "pmy7767jv",
+   "category": "gifts",
+   "color": "blue",
+   "title": {
+    "ar": "الرب قريب",
+    "en": ""
+   },
+   "description": {
+    "ar": "تقويم يومي مع آية",
+    "en": ""
+   },
+   "price": "50",
+   "image": "https://raw.githubusercontent.com/meladissa456-cpu/bible-society-syria-content/HEAD/img/pmy7767jv-my776a4s.jpg"
+  },
+  {
    "id": "bible",
    "category": "bibles",
    "color": "blue",
